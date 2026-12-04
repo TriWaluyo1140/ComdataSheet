@@ -67,10 +67,10 @@
       }
     ]
   },
-  "diperbarui": "2026-12-03T17:56:41+00:00",
+  "diperbarui": "2026-12-04T10:09:46+00:00",
   "kurs": {
-    "usd_idr": 18428.99,
-    "diperbarui": "2026-12-03T17:56:37+00:00"
+    "usd_idr": 18438.22,
+    "diperbarui": "2026-12-04T10:09:41+00:00"
   },
   "produk": [
     {
@@ -108,8 +108,8 @@
       "lama_indent_hari": 14,
       "jenis_supplier": "import",
       "mata_uang_sumber": "USD",
-      "harga_idr": 10852000,
-      "harga_sebelumnya": 10811000,
+      "harga_idr": 10857000,
+      "harga_sebelumnya": 10852000,
       "halaman": "produk/cds-101-microhard-p900-enc-miniature-mesh-1w-900mhz.html"
     },
     {
@@ -150,8 +150,8 @@
       "lama_indent_hari": 14,
       "jenis_supplier": "import",
       "mata_uang_sumber": "USD",
-      "harga_idr": 12496000,
-      "harga_sebelumnya": 12449000,
+      "harga_idr": 12502000,
+      "harga_sebelumnya": 12496000,
       "halaman": "produk/cds-102-microhard-p2400-enclosed-wireless-modem-1w.html"
     },
     {
@@ -192,8 +192,8 @@
       "lama_indent_hari": 14,
       "jenis_supplier": "import",
       "mata_uang_sumber": "USD",
-      "harga_idr": 24334000,
-      "harga_sebelumnya": 24242000,
+      "harga_idr": 24346000,
+      "harga_sebelumnya": 24334000,
       "halaman": "produk/cds-103-microhard-p400-345kbps-400-900mhz.html"
     },
     {
@@ -223,8 +223,8 @@
       "lama_indent_hari": 14,
       "jenis_supplier": "import",
       "mata_uang_sumber": "USD",
-      "harga_idr": 19401000,
-      "harga_sebelumnya": 19328000,
+      "harga_idr": 19411000,
+      "harga_sebelumnya": 19401000,
       "halaman": "produk/cds-104-bladerf-2-0-micro-xa4.html"
     },
     {
@@ -254,8 +254,8 @@
       "lama_indent_hari": null,
       "jenis_supplier": "import",
       "mata_uang_sumber": "USD",
-      "harga_idr": 23676000,
-      "harga_sebelumnya": 23587000,
+      "harga_idr": 23688000,
+      "harga_sebelumnya": 23676000,
       "halaman": "produk/cds-105-bladerf-2-0-micro-xa5.html"
     },
     {
@@ -285,8 +285,8 @@
       "lama_indent_hari": 14,
       "jenis_supplier": "import",
       "mata_uang_sumber": "USD",
-      "harga_idr": 29924000,
-      "harga_sebelumnya": 29811000,
+      "harga_idr": 29939000,
+      "harga_sebelumnya": 29924000,
       "halaman": "produk/cds-106-bladerf-2-0-micro-xa9.html"
     },
     {
@@ -384,8 +384,8 @@
       "lama_indent_hari": 14,
       "jenis_supplier": "import",
       "mata_uang_sumber": "USD",
-      "harga_idr": 1480000,
-      "harga_sebelumnya": 1475000,
+      "harga_idr": 1481000,
+      "harga_sebelumnya": 1480000,
       "halaman": "produk/cds-110-tri-band-antenna.html"
     }
   ]
