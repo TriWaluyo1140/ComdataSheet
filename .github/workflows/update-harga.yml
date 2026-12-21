@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -62,6 +62,9 @@ jobs:
           done
           echo "Gagal menyimpan setelah 5 percobaan."; exit 1
 
+      - id: pages
+        uses: actions/configure-pages@v5
+
       - name: Siapkan file website (tanpa data supplier & modal)
         run: |
           mkdir -p _site/data
@@ -70,11 +73,34 @@ jobs:
           if [ -d files ]; then cp -r files _site/; fi
           touch _site/.nojekyll
 
-      - uses: actions/configure-pages@v5
+      - name: Buat halaman produk untuk Google, sitemap & feed Merchant Center
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python scripts/build_seo.py _site
 
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
+      # Server GitHub Pages kadang gagal sesaat ("Deployment failed, try again later").
+      # Publikasi diulang otomatis maks. 3 kali supaya harga baru tetap tampil di website.
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Tunggu sebelum mengulang publikasi (1)
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Tunggu sebelum mengulang publikasi (2)
+        if: steps.deploy.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        run: sleep 180
+
+      - id: deploy3
+        if: steps.deploy.outcome == 'failure' && steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v4
